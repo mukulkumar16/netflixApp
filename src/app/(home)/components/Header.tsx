@@ -10,7 +10,7 @@ export default function Header() {
         <h1 className="text-2xl font-bold text-red-600">
           <Link href="/searchresult">
             <h1 className="text-3xl font-extrabold text-red-500 tracking-wide drop-shadow-[0_0_10px_rgba(255,0,0,0.7)]">
-              CineCrush
+              CineMovie
             </h1>
           </Link>
         </h1>

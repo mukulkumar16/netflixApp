@@ -26,7 +26,7 @@ export default async function Page() {
         {/* Navbar */}
         <div className="w-full flex justify-between items-center py-5 px-3 md:px-10 fixed top-0 left-0 bg-gradient-to-b from-black/80 to-transparent z-50">
          <h1 className="text-3xl font-extrabold text-red-500 tracking-wide drop-shadow-[0_0_10px_rgba(255,0,0,0.7)]">
-  CineCrush
+  CineMovie
 </h1>
 
           <Link href={"/form"}>
